@@ -10,7 +10,7 @@ under the `@de_canter` org. Nothing product-specific belongs here.
 
 1. `docs/TODO.md` — Jeff's action list and the **queue of plans to run next**.
 2. `docs/design/kernel-ontology.md` — Track A spec (domain vocabulary).
-3. `docs/design/ai-abstractions.md` — Track B spec (AI packages) and the apogee.build showcase.
+3. `docs/design/ai-abstractions.md` — Track B spec (AI packages) and the apogee.build showcase; `docs/design/chat-kit.md` — the chat-kit spec.
 4. `docs/plans/` — open plans and kickoff notes; `docs/plans/completed/` — what shipped, with outcome notes.
 5. `docs/consuming.md` — how other repos install the packages (`pnpm add @de_canter/apogee-<name>` from npm) and how releases publish.
 

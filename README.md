@@ -22,7 +22,7 @@ Apache-2.0. © de_canter LLC (de|canter). Public since 2026-09-20; [`docs/open-s
 | [`@de_canter/apogee-documents-ai`](packages/documents-ai) | 0.2.0 | Classify, extract, confirm: host taxonomy and per-type Zod schemas, every claim an assertion with confidence, corrections and an audit sink, cross-document reconciliation, a staged resumable pipeline |
 | [`@de_canter/apogee-knowledge`](packages/knowledge) | 0.2.0 | Retrieval: markdown chunking with stable ids, lexical and vector chunk stores with scopes and reingest, excerpts with citations as a prompt contributor |
 | [`@de_canter/apogee-integrations`](packages/integrations) | 0.2.0 | No-code REST patterns: templates over the host context with vault secrets, five auth methods, rate limit, circuit breaker, retry, dead letters with replay, drift detection, inbound webhooks with classification, admin tools |
-| [`@de_canter/apogee-chat-kit`](packages/chat-kit) | 0.3.1 | Chat-native capabilities: one resource declaration becomes MCP tools (structured output, derived read-only/destructive annotations), agent tools, and an HTTP handler, all returning `{ state, allowed_next_actions, ui? }` |
+| [`@de_canter/apogee-chat-kit`](packages/chat-kit) | 0.3.2 | Chat-native capabilities: one resource declaration becomes MCP tools (structured output, portable schemas, derived read-only/destructive annotations), agent tools, and an HTTP handler, all returning `{ state, allowed_next_actions, ui? }` |
 | [`@de_canter/apogee-chat-kit-app`](packages/chat-kit-app) | 0.1.0 | Fragment runtime for chat-kit: render an envelope inside an MCP Apps host or a product app and act through tools, one React card for both |
 | [`@de_canter/apogee-grid-commander`](packages/grid-commander) | 0.1.0 | Cockpit-grade React data grid over TanStack Table and Virtual: renderers, editors, context menu, detail panel, status bar, keyboard model, themes |
 
@@ -79,12 +79,14 @@ Release. Tag in dependency order when several packages change.
   kernel spec (Track A) and its vocabulary.
 - [`docs/design/ai-abstractions.md`](docs/design/ai-abstractions.md): the AI
   packages spec (Track B) and the apogee.build showcase.
+- [`docs/design/chat-kit.md`](docs/design/chat-kit.md): the chat-kit spec
+  (capabilities, the envelope, the remote kit).
 - [`docs/plans/`](docs/plans): open plans; [`completed/`](docs/plans/completed)
   holds what shipped, each with an outcome note.
 - [`docs/consuming.md`](docs/consuming.md): installing the packages elsewhere.
 - [`docs/TODO.md`](docs/TODO.md): the action list and the queue of plans.
-- [`docs/open-source.md`](docs/open-source.md): the audit and the remaining
-  steps before the repo goes public.
+- [`docs/open-source.md`](docs/open-source.md): the audit and the checklist
+  from going public, kept as the record.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): how to propose changes.
 
 ## License
