@@ -30,4 +30,4 @@ HTTP. Spec: `docs/design/kernel-ontology.md`.
 
 ## Consuming from another repo
 
-See `docs/consuming.md`: GitHub Release tarballs plus a `pnpm.overrides` block.
+`pnpm add @de_canter/apogee-kernel` from npm. See `docs/consuming.md` for upgrading and the tarball fallback.

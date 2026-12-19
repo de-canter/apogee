@@ -1,5 +1,7 @@
 # B3 kickoff notes — `@de_canter/apogee-rules` (behavior engine lift)
 
+> **Filed 2026-12-18:** B3 shipped (`2026-09-18-b3-rules.md` in this folder has the plan and its outcome); these kickoff notes are kept beside it as the survey record.
+
 **Created:** 2026-09-18, written before a context compaction so the survey facts survive.
 **Spec:** `docs/design/ai-abstractions.md` §3.6. **Prerequisites:** B1, B2 merged (ai 0.2.0, prompts 0.1.1, agent 0.1.0, kernel 0.1.0).
 

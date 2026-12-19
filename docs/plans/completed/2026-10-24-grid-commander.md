@@ -1,5 +1,7 @@
 # `@de_canter/apogee-grid-commander` 0.1.0 Implementation Plan
 
+> **Outcome (filed 2026-12-18):** Completed. Merged via de-canter/apogee#7 on 2026-10-24 with `0.1.0-rc.1` published under the `next` dist-tag (`grid-commander-v0.1.0-rc.1`); de-canter/apogee#8 bumped to `0.1.0`, tagged `grid-commander-v0.1.0` and published to npm on 2026-10-25. This note was written from the repository history after the fact, so it records no deviations from the plan's text.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Extract the archived TitlePrompt Grid Commander into `packages/grid-commander` of this repo as a clean, typed, versioned Apogee package, published as `0.1.0-rc.1` from the branch and `0.1.0` after merge.
